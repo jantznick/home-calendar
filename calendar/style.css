@@ -1,0 +1,52 @@
+/* Custom styles for calendar display */
+
+/* Smooth scrolling for calendar cells */
+#calendar > div {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e0 transparent;
+}
+
+#calendar > div::-webkit-scrollbar {
+    width: 4px;
+}
+
+#calendar > div::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#calendar > div::-webkit-scrollbar-thumb {
+    background-color: #cbd5e0;
+    border-radius: 2px;
+}
+
+/* Ensure calendar cells maintain aspect ratio */
+#calendar {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+#calendar > div {
+    min-height: 120px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #calendar > div {
+        min-height: 80px;
+        font-size: 0.875rem;
+    }
+}
+
+/* Animation for loading state */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+#loading {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+

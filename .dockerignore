@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+.DS_Store
+*.log
+.git
+.gitignore
+frontend/node_modules
+backend/node_modules
+frontend/dist
+backend/dist
+
